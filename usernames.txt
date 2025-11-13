@@ -1,0 +1,10 @@
+root
+admin
+user
+test
+ubuntu
+kali
+guest
+backup
+www-data
+postfix
